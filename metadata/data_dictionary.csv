@@ -1,0 +1,6 @@
+field,type,description,unit_or_encoding,source_notes
+Video,integer,Observation identifier from source workbook,integer identifier,Original Video column; unique in this extract
+R0,number,Horizontal coordinate for the requested scatter plot,µm (workshop assumption),Original unit and physical definition unverified
+pa,number,Vertical coordinate for the requested scatter plot,kPa (workshop assumption),Original unit and physical definition unverified
+regime,integer,Category controlling marker shape,0;1;2;3,Scientific meanings not supplied; codes preserved verbatim
+FPS,integer,Frames per second (inferred from column name),frames/s (inferred),Acquisition interpretation not independently verified
